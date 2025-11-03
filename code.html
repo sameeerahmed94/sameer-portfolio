@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en" style="scroll-behavior: smooth;">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sameer Ahmed - ICT Project</title>
+    <!-- Load Tailwind CSS --><script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configure Tailwind for the custom theme --><script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-dark': '#1F2937', // Dark Slate
+                        'accent-orange': '#F59E0B', // Amber
+                        'text-light': '#F3F4F6', // Light Gray
+                        'card-bg': '#374151', // Slightly lighter slate
+                        'input-bg': '#4B5563', // New, distinct background for input fields
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom styles for simplicity and focus on design */
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 3px;
+            background: #F59E0B;
+            margin-top: 8px;
+            border-radius: 9999px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .skill-bar-label {
+            @apply font-semibold text-sm;
+        }
+        /* Custom styling for the educational journey cards */
+        .edu-card {
+            @apply bg-input-bg p-6 rounded-xl shadow-lg border-l-4 border-accent-orange text-left transition duration-300 transform hover:scale-[1.01] hover:shadow-2xl;
+        }
+        .edu-grade {
+            @apply text-xl font-bold text-accent-orange mt-2;
+        }
+    </style>
+</head>
+
+<body class="bg-primary-dark text-text-light font-sans leading-relaxed">
+
+    <!-- Sticky Navigation Header --><header class="sticky top-0 z-50 bg-primary-dark shadow-lg bg-opacity-95 backdrop-blur-sm">
+        <nav class="container mx-auto px-4 sm:px-6 lg:px-8 py-3 flex justify-between items-center">
+            <a href="#home" class="text-2xl font-bold text-accent-orange hover:text-text-light transition-colors">Sameer Ahmed</a>
+            <div id="nav-menu" class="hidden md:flex space-x-6 text-base">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#profile" class="nav-link">Profile & Skills</a>
+                <a href="#education" class="nav-link">Educational Journey</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <button id="menu-button" class="md:hidden text-text-light p-2 rounded-lg hover:bg-card-bg transition-colors">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </nav>
+        <!-- Mobile Menu --><div id="mobile-menu" class="hidden md:hidden bg-primary-dark pb-4 px-4">
+            <a href="#home" class="block py-2 text-text-light hover:bg-card-bg px-3 rounded-lg" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Home</a>
+            <a href="#profile" class="block py-2 text-text-light hover:bg-card-bg px-3 rounded-lg" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Profile & Skills</a>
+            <a href="#education" class="block py-2 text-text-light hover:bg-card-bg px-3 rounded-lg" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Educational Journey</a>
+            <a href="#contact" class="block py-2 text-text-light hover:bg-card-bg px-3 rounded-lg" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Contact</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- 1. HOME Section --><section id="home" class="min-h-screen flex items-center bg-gray-900 border-b-4 border-card-bg" style="background-image: url('https://placehold.co/1920x1080/1F2937/F59E0B?text=BBA+Design+Focus'); background-size: cover; background-blend-mode: overlay;">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center py-20">
+                <div class="bg-card-bg bg-opacity-90 p-8 md:p-12 rounded-2xl shadow-2xl max-w-4xl mx-auto">
+                    <h1 class="text-4xl md:text-6xl font-extrabold mb-4 text-text-light">SAMEER AHMED</h1>
+                    <p class="text-xl md:text-3xl text-accent-orange mb-6 font-light">Bachelor of Business Administration (BBA) | 3rd Semester</p>
+                    <p class="text-lg text-text-light mb-10 max-w-2xl mx-auto">Focused on mastering fundamental business concepts in Finance, Marketing, and Management. This portfolio showcases my academic work and core competencies.</p>
+                    <a href="#education" class="cta-button bg-accent-orange hover:bg-amber-600 transition-all">Explore Academic Work</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. PROFILE & SKILLS Section --><section id="profile" class="container mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24 text-center border-b-4 border-card-bg">
+            <h2 class="section-title text-3xl md:text-4xl font-bold mb-12">Profile & Key Skills</h2>
+            <div class="grid lg:grid-cols-2 gap-10 items-start">
+                
+                <!-- About Me --><div class="bg-card-bg p-8 rounded-xl shadow-xl text-left">
+                    <!-- Profile Picture --><div class="flex justify-center mb-6">
+                        <img src="dp1.png" alt="Sameer Ahmed Profile Picture" class="w-40 h-40 rounded-full object-cover border-4 border-accent-orange shadow-lg">
+                    </div>
+                    
+                    <h3 class="text-2xl font-semibold text-accent-orange mb-4">About Sameer</h3>
+                    <p class="text-text-light mb-4">
+                        I am currently in my 3rd semester of the BBA program, building a solid foundation in **financial analysis** and **organizational behavior**. I excel at using digital tools for data presentation and academic research.
+                    </p>
+                    <p class="text-text-light">
+                        My goal is to effectively apply classroom learning to solve structured business problems, focusing on clarity and accuracy in all deliverables.
+                    </p>
+                    <!-- Simple Academic Status --><div class="mt-6 pt-4 border-t border-primary-dark">
+                        <p class="font-medium text-accent-orange">Academic Standing:</p>
+                       
+                    </div>
+                </div>
+
+                <!-- Skills & Achievements --><div class="bg-card-bg p-8 rounded-xl shadow-xl text-left">
+                    <h3 class="text-2xl font-semibold text-accent-orange mb-6">Core Competencies</h3>
+                    <div class="space-y-4">
+                        <!-- Skill 1: Financial Concepts --><div>
+                            <span class="skill-bar-label">Financial Accounting Principles</span>
+                            <div class="w-full bg-primary-dark rounded-full h-3 mt-1">
+                                <div class="bg-accent-orange h-3 rounded-full" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <!-- Skill 2: Data Presentation --><div>
+                            <span class="skill-bar-label">Microsoft Excel & Data Analysis</span>
+                            <div class="w-full bg-primary-dark rounded-full h-3 mt-1">
+                                <div class="bg-accent-orange h-3 rounded-full" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <!-- Skill 3: Marketing Fundamentals --><div>
+                            <span class="skill-bar-label">Marketing Strategy Fundamentals</span>
+                            <div class="w-full bg-primary-dark rounded-full h-3 mt-1">
+                                <div class="bg-accent-orange h-3 rounded-full" style="width: 75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Simplified Achievements --><div class="mt-8">
+                        <h4 class="text-xl font-semibold text-text-light mb-3 border-b border-primary-dark pb-1">Academic Highlights</h4>
+                        <ul class="list-disc list-inside space-y-2 ml-4 text-sm opacity-90">
+                            <li>Achieved top marks on the latest **Financial Statement Analysis** assignment.</li>
+                            <li>Team leader for the **Market Segmentation Report** (Fall 2025).</li>
+                            <li>Active member of the Student Business Society.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. EDUCATIONAL JOURNEY Section --><section id="education" class="container mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24 text-center border-b-4 border-card-bg">
+            <h2 class="section-title text-3xl md:text-4xl font-bold mb-12">Educational Journey</h2>
+            <div class="grid md:grid-cols-1 lg:grid-cols-3 gap-8 max-w-4xl mx-auto">
+                
+                <!-- Education 1: University (BBA) -->
+                <div class="edu-card">
+                    <h3 class="text-xl font-semibold text-text-light mb-1">Sindh Madressatul Islam University - SMIU </h3>
+                    <p class="text-sm font-medium text-accent-orange mb-3">BBA Program </p>
+                    <p class="text-text-light opacity-90 text-sm">Currently enrolled and specializing in core business areas including Management Accounting and Microeconomics. Focused on achieving a strong foundation.</p>
+                    <p class="edu-grade">Continue</p>
+                </div>
+
+                <!-- Education 2: College/Intermediate -->
+                <div class="edu-card">
+                    <h3 class="text-xl font-semibold text-text-light mb-1">FG boys college karachi cantt </h3>
+                    <p class="text-sm font-medium text-accent-orange mb-3">Intermediate (2023)</p>
+                    <p class="text-text-light opacity-90 text-sm">Cleared in Pre - Medical. Learned how to teckle procrastination.</p>
+                    <p class="edu-grade">Grade: 60%</p>
+                </div>
+
+                <!-- Education 3: School/Matriculation -->
+                <div class="edu-card">
+                    <h3 class="text-xl font-semibold text-text-light mb-1">STUDY INN MODEL SCHOOL (SIMS)</h3>
+                    <p class="text-sm font-medium text-accent-orange mb-3">Matriculation(2021)</p>
+                    <p class="text-text-light opacity-90 text-sm">Achieved high marks across all science subjects. Built a solid base for critical thinking and time management.</p>
+                    <p class="edu-grade">Grade: 87%</p>
+                </div>
+            </div>
+            
+            <!-- RESUME LINK (Prominent) -->
+            <div class="mt-16">
+                <h3 class="text-2xl font-bold text-text-light mb-6">View My Resume</h3>
+                <a href="sam.pdf" target="_blank" class="cta-button bg-accent-orange hover:bg-amber-600 transition-all text-lg">
+                    Download Resume (PDF)
+                </a>
+            </div>
+        </section>
+
+        <!-- 4. CONTACT Section --><section id="contact" class="container mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24 text-center">
+            <h2 class="section-title text-3xl md:text-4xl font-bold mb-12">Get In Touch</h2>
+            <div class="max-w-xl mx-auto bg-card-bg p-8 rounded-xl shadow-2xl">
+                <p class="text-text-light mb-6 opacity-90">I am available for academic collaboration and entry-level internship opportunities. Feel free to connect!</p>
+                
+                <form action="#" method="POST" class="space-y-4 text-left">
+                    <!-- Input 1: Name --><div>
+                        <label for="name" class="block text-sm font-medium mb-1 text-text-light">Name</label>
+                        <input type="text" id="name" name="name" class="input-field" placeholder="Your Name" required>
+                    </div>
+                    <!-- Input 2: Email --><div>
+                        <label for="email" class="block text-sm font-medium mb-1 text-text-light">Email</label>
+                        <input type="email" id="email" name="email" class="input-field" placeholder="your.email@example.com" required>
+                    </div>
+                    <!-- Input 3: Message --><div>
+                        <label for="message" class="block text-sm font-medium mb-1 text-text-light">Message</label>
+                        <textarea id="message" name="message" rows="3" class="input-field" placeholder="Say hello or ask about a project..." required></textarea>
+                    </div>
+                    <button type="submit" class="cta-button bg-accent-orange hover:bg-amber-600 w-full">Send Message</button>
+                </form>
+
+                <div class="mt-8 pt-6 border-t border-primary-dark">
+                    <p class="text-sm font-medium text-text-light">Connect via LinkedIn:</p>
+                    <a href="#" target="_blank" class="text-accent-orange hover:underline text-base">https://www.linkedin.com/in/sameer-ahmed94/</a><br
+                    <a href="#" target="_blank" class="text-accent-orange hover:underline text-base">sameeerahmed.94@gmail.com<br>0306-0895840
+</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer --><footer class="bg-primary-dark border-t border-card-bg py-8">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center text-sm text-text-light opacity-60">
+            &copy; <color="golden"> 2025 Sameer Ahmed.</color> ICT Project.
+        </div>
+    </footer>
+
+    <!-- CSS Style Definitions (Internal Styles for Tailwind classes not possible) --><style>
+        .cta-button {
+            @apply inline-flex items-center justify-center px-8 py-3 text-base font-medium rounded-lg shadow-lg transition duration-300 transform hover:scale-[1.02];
+        }
+        .nav-link {
+            @apply text-text-light font-medium hover:text-accent-orange transition-colors relative pb-1;
+        }
+        .nav-link:hover::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0px;
+            width: 100%;
+            height: 2px;
+            background-color: #F59E0B;
+            border-radius: 9999px;
+        }
+        .project-card {
+            @apply bg-card-bg rounded-xl shadow-xl overflow-hidden transition duration-300 transform hover:shadow-2xl hover:shadow-accent-orange/30;
+        }
+        /* UPDATED: Input Field Styling for better alignment and contrast */
+        .input-field {
+            /* Input Background is now input-bg (#4B5563) for better visual separation from primary-dark */
+            @apply w-full p-3 rounded-lg bg-input-bg border border-gray-600 focus:border-accent-orange focus:ring-accent-orange focus:ring-1 text-text-light transition duration-200;
+        }
+        .tag-label {
+             @apply inline-block bg-primary-dark rounded-full px-3 py-1 text-xs font-semibold text-text-light mt-2 mr-2;
+        }
+    </style>
+
+    <!-- JavaScript for Mobile Menu and Smooth Scrolling --><script>
+        document.getElementById('menu-button').addEventListener('click', function() {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+
+        // Simple smooth scrolling using anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                document.querySelector(targetId).scrollIntoView({
+                    behavior: 'smooth'
+                });
+                // Close mobile menu on click (for mobile view)
+                if (!document.getElementById('menu-button').classList.contains('hidden')) {
+                    document.getElementById('mobile-menu').classList.add('hidden');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
